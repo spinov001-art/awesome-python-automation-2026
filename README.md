@@ -82,6 +82,7 @@
 
 - [python-morning-briefing](https://github.com/spinov001-art/python-morning-briefing) — Automated morning routine (weather, news, stocks, GitHub)
 - [build-weather-bot](https://github.com/spinov001-art/build-weather-bot) — Telegram weather bot, zero API keys
+- [build-job-alert-bot](https://github.com/spinov001-art/build-job-alert-bot) — Remote job alerts via Telegram, 47 lines
 - [build-price-tracker](https://github.com/spinov001-art/build-price-tracker) — Crypto price alerts via Telegram
 
 ## Testing
