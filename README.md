@@ -102,6 +102,13 @@
 
 ---
 
+## Developer Tools
+
+- [python-web-monitor](https://github.com/spinov001-art/python-web-monitor) — Track website changes, Telegram alerts
+- [python-log-analyzer](https://github.com/spinov001-art/python-log-analyzer) — Parse Apache/Nginx/JSON logs, zero deps
+- [python-api-tester](https://github.com/spinov001-art/python-api-tester) — REST API testing from command line
+- [python-csv-toolkit](https://github.com/spinov001-art/python-csv-toolkit) — Clean, dedupe, merge CSV files
+
 ## Contributing
 
 PRs welcome! Please follow the [Awesome guidelines](https://github.com/sindresorhus/awesome/blob/main/contributing.md).
