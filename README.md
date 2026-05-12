@@ -25,6 +25,7 @@
 - [requests-html](https://github.com/psf/requests-html) — Pythonic HTML parsing with JS rendering
 - [MechanicalSoup](https://github.com/MechanicalSoup/MechanicalSoup) — Automate website interaction
 - [Crawlee](https://github.com/apify/crawlee-python) — Apify's Python web scraping framework
+- [hauntapi](https://pypi.org/project/hauntapi/) — Python SDK for URL + prompt based structured web extraction
 
 ## Browser Automation
 
