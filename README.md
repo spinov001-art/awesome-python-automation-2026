@@ -33,6 +33,8 @@
 - [Pyppeteer](https://github.com/pyppeteer/pyppeteer) — Python port of Puppeteer
 - [DrissionPage](https://github.com/g1879/DrissionPage) — Combines browser control and requests
 - [undetected-chromedriver](https://github.com/ultrafunkamsterdam/undetected-chromedriver) — Stealth Chrome automation
+- [nodriver](https://github.com/ultrafunkamsterdam/nodriver) — Async successor to undetected-chromedriver that talks to Chrome directly
+- [selenium-to-nodriver](https://github.com/YasakaH/selenium-to-nodriver) — CLI that scans a Selenium Python script and prints a line-by-line nodriver migration report
 
 ## API Clients (No Key Needed)
 
